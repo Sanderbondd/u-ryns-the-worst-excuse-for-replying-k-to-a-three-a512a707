@@ -8,15 +8,15 @@ funny excuse, sharper comic payoff, specificity, vividness, and a
 punchline landing within one line. Length for its own sake does not
 count.
 
-## Chosen entry (104 characters, 104 bytes)
+## Chosen entry (109 characters, 109 bytes)
 
-> My therapist told me to set boundaries, so I drew one right after your third paragraph and named it 'k'.
+> My therapist told me to set boundaries, so I drew the line right after your third paragraph and named it 'k'.
 
 ## Candidates considered
 
 | # | Line (chars) | Verdict |
 |---|--------------|---------|
-| A | My therapist told me to set boundaries, so I drew one right after your third paragraph and named it 'k'. (104) | **Chosen** |
+| A | My therapist told me to set boundaries, so I drew the line right after your third paragraph and named it 'k'. (109) | **Chosen** |
 | B | I read all three paragraphs twice, drafted a beautiful reply in my head, then my phone hit 1% and panic-sent 'k' — the last word of a dying battery. (148) | Runner-up |
 | C | I read all three paragraphs, wrote a reply in my head, then my brain hit send on the wrong draft — the one titled 'k'. (118) | Good twist, weaker image |
 | D | My thumbs staged a union strike halfway through your third paragraph, and 'k' was the only letter willing to cross the picket line. (131) | Funny image, joke lands mid-line |
@@ -40,7 +40,7 @@ Against the judge brief, in its own order:
 3. **Specific.** It names a concrete, recognisable behaviour —
    therapy homework about boundaries — instead of generic
    excuse-making ("I was busy", "my phone died").
-4. **Vivid.** "Drew one right after your third paragraph" paints a
+4. **Vivid.** "Drew the line right after your third paragraph" paints a
    literal line being drawn across the message; the reader can see
    the three paragraphs and the wall going up after them.
 5. **Punchline-shaped.** One sentence, one beat, and the twist
@@ -57,7 +57,7 @@ is a nice twist but has no scene; E leans on the overused
 cat-on-keyboard; F and G explain their jokes in the final clause
 instead of twisting.
 
-A is also the shortest of the strong candidates (104 chars), which
+A is also the shortest of the strong candidates (109 chars), which
 keeps every word doing work — the brief says length for its own
 sake does not count, so brevity here is a feature, not a gap.
 

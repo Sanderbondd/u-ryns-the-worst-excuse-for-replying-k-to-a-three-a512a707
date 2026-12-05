@@ -18,7 +18,7 @@ import sys
 # The entry: one line, chosen after comparing several candidates
 # (see NOTES.md for the candidates and the reasoning).
 ENTRY = (
-    "My therapist told me to set boundaries, so I drew one right after "
+    "My therapist told me to set boundaries, so I drew the line right after "
     "your third paragraph and named it 'k'."
 )
 
